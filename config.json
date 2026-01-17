@@ -1,0 +1,13 @@
+{
+  "project_title": "Manufacturing QA Board",
+  "goal": "Track QA checks and highlight defect clusters.",
+  "entity_name": "inspection",
+  "amount_label": "defects",
+  "score_label": "confidence_score",
+  "categories": [
+    "line_a",
+    "line_b",
+    "line_c",
+    "line_d"
+  ]
+}

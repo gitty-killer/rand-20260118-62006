@@ -1,0 +1,115 @@
+{
+  "items": [
+    {
+      "id": "inspection-01",
+      "name": "inspection_01",
+      "category": "line_a",
+      "amount": 13,
+      "score": 53,
+      "status": "ok"
+    },
+    {
+      "id": "inspection-02",
+      "name": "inspection_02",
+      "category": "line_b",
+      "amount": 16,
+      "score": 56,
+      "status": "ok"
+    },
+    {
+      "id": "inspection-03",
+      "name": "inspection_03",
+      "category": "line_c",
+      "amount": 19,
+      "score": 59,
+      "status": "ok"
+    },
+    {
+      "id": "inspection-04",
+      "name": "inspection_04",
+      "category": "line_d",
+      "amount": 22,
+      "score": 62,
+      "status": "needs_review"
+    },
+    {
+      "id": "inspection-05",
+      "name": "inspection_05",
+      "category": "unknown",
+      "amount": 25,
+      "score": 65,
+      "status": "ok"
+    },
+    {
+      "id": "inspection-06",
+      "name": "inspection_06",
+      "category": "line_b",
+      "amount": 28,
+      "score": 68,
+      "status": "ok"
+    },
+    {
+      "id": "inspection-07",
+      "name": "inspection_07",
+      "category": "line_c",
+      "amount": 31,
+      "score": 71,
+      "status": "ok"
+    },
+    {
+      "id": "inspection-08",
+      "name": "inspection_08",
+      "category": "line_d",
+      "amount": 34,
+      "score": 74,
+      "status": "needs_review"
+    },
+    {
+      "id": "inspection-09",
+      "name": "inspection_09",
+      "category": "line_a",
+      "amount": 37,
+      "score": 77,
+      "status": "ok"
+    },
+    {
+      "id": "inspection-10",
+      "name": "inspection_10",
+      "category": "line_b",
+      "amount": 40,
+      "score": 80,
+      "status": "ok"
+    },
+    {
+      "id": "inspection-11",
+      "name": "inspection_11",
+      "category": "line_c",
+      "amount": 43,
+      "score": 83,
+      "status": "ok"
+    },
+    {
+      "id": "inspection-12",
+      "name": "inspection_12",
+      "category": "line_d",
+      "amount": 46,
+      "score": 86,
+      "status": "needs_review"
+    }
+  ],
+  "rules": {
+    "min_amount": 5,
+    "max_amount": 60,
+    "allowed_statuses": [
+      "ok",
+      "needs_review",
+      "blocked"
+    ]
+  },
+  "expected": {
+    "total_amount": 354,
+    "avg_score": 69.5,
+    "top_item": "inspection-12",
+    "issue_count": 1
+  }
+}
